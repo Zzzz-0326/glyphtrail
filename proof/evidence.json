@@ -1,0 +1,152 @@
+{
+  "reports": {
+    "direct": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_c60982640e2a4c9fa4599bb1",
+        "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+        "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-aa405ec273158c23ce1b1350030a03c3f0f52fa26fb920364c76b4d4786ee8fb",
+        "pack": {
+          "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+          "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c"
+        }
+      }
+    },
+    "catalogue": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_18d8b603d630419bb9a914ce",
+        "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+        "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-2d967b0f24e8da6be21e913921c050ff0a9bb7bc802ab4c36927b572ddc54fbb",
+        "pack": {
+          "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+          "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c"
+        }
+      }
+    },
+    "boundary": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_a1cbb19186c34651bdf89fef",
+        "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+        "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-954460080dc37264aa68a7846b590ba46ffc9d67d9193fc5ddce41760ca911a0",
+        "pack": {
+          "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+          "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c"
+        }
+      }
+    },
+    "invisible": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_1607645a70364cc1901f224f",
+        "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+        "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-bc09483ee7a354aa9a0863ae9eeb06fed22de0434e7944fb49fe1ca6bd394b7e",
+        "pack": {
+          "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+          "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c"
+        }
+      }
+    },
+    "width": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_d5096eea4e824fe798bb4dbb",
+        "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+        "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-99b825a1817d1863f0421cbd9b5998a35cc18254b6f300fcc305c3c92fe6fb1f",
+        "pack": {
+          "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+          "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c"
+        }
+      }
+    }
+  },
+  "matches": [
+    {
+      "card": "boundary",
+      "objectId": "sha256-f77fbeb500c917aa2e33026b9fb393326e21d27bbd8b337fbc6b676071a844c4",
+      "line": 3,
+      "text": "在连续中文里查找零宽空格时，先确认检索器是否要求词边界。",
+      "start": 117,
+      "end": 129,
+      "index": 8,
+      "term": "零宽空格",
+      "via": "phrase",
+      "query": "\"在连续中文里查找零宽空格时\""
+    },
+    {
+      "card": "invisible",
+      "objectId": "sha256-17ff62cd58d92de8dfbcaa78f701fa1cebe5e49447693f1975b03aeb06c20c9d",
+      "line": 10,
+      "text": "两段文字看起来相同，复制后却搜不到。检查两字之间是否夹有零宽空格或其他格式字符。",
+      "start": 179,
+      "end": 191,
+      "index": 28,
+      "term": "零宽空格",
+      "via": "phrase",
+      "query": "\"检查两字之间是否夹有零宽空格或其他格式字符\""
+    },
+    {
+      "card": "width",
+      "objectId": "sha256-0ba740e46f6279a3caa33dfe1a663ae9df1df646e4dc64ef2d26db4cc9aa1bbb",
+      "line": 45,
+      "text": "全角字母ＡＢＣ和半角字母ABC需要分开核对。搜索框可以提示兼容写法，标识符比较要遵循对应系统的规则。",
+      "start": 98,
+      "end": 107,
+      "index": 4,
+      "term": "ＡＢＣ",
+      "via": "card",
+      "query": "\"GlyphTrail · width\""
+    }
+  ]
+}

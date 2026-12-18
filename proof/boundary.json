@@ -1,0 +1,96 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+    "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_a1cbb19186c34651bdf89fef",
+    "createdAt": "2026-12-18T11:40:58.183Z",
+    "imageId": "glyphtrail",
+    "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+    "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+    "query": "\"在连续中文里查找零宽空格时\"",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 5,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 32,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "在连续中文里查找零宽空格时",
+              "phrase": true
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-010040e94137cf227d2dcd2f338ebbcbf595c7570ff6e3cdff43cf78f9a0ffdb",
+      "hits": [
+        {
+          "objectId": "sha256-f77fbeb500c917aa2e33026b9fb393326e21d27bbd8b337fbc6b676071a844c4",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-260cc5e1e9a6a3441332f5dcfefb69696fed679888bd40bbc9d4394a49a1b77d"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-010040e94137cf227d2dcd2f338ebbcbf595c7570ff6e3cdff43cf78f9a0ffdb",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-f77fbeb500c917aa2e33026b9fb393326e21d27bbd8b337fbc6b676071a844c4",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-9f9243740eb7bb7ac18fe1c6cf02a26e2651eb700cd8552c4a5c6ffe5507c2f1"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-f77fbeb500c917aa2e33026b9fb393326e21d27bbd8b337fbc6b676071a844c4",
+        "start": 0,
+        "end": 481
+      }
+    ]
+  }
+}

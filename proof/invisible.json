@@ -1,0 +1,96 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+    "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_1607645a70364cc1901f224f",
+    "createdAt": "2026-12-18T11:40:58.695Z",
+    "imageId": "glyphtrail",
+    "byteSha256": "aabbe415e0a4680df6c22ae0f00953baf8faefc3440e4d7c45902e69d16553c1",
+    "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+    "query": "\"检查两字之间是否夹有零宽空格或其他格式字符\"",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 5,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 32,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "检查两字之间是否夹有零宽空格或其他格式字符",
+              "phrase": true
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-b523cabfc307ccd92a09e76ab7ef3355b28066c6d008f72603c0750c79a2f59f",
+      "hits": [
+        {
+          "objectId": "sha256-17ff62cd58d92de8dfbcaa78f701fa1cebe5e49447693f1975b03aeb06c20c9d",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-c868e777d82014ac10f4af56c4d99af4bf2796dd950e6790f7711f407a6bb71d"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-41e2119c4fd10efeab0dba1213167bb7d2cd48d429cb3bd523120fe366f7162c",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-b523cabfc307ccd92a09e76ab7ef3355b28066c6d008f72603c0750c79a2f59f",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-17ff62cd58d92de8dfbcaa78f701fa1cebe5e49447693f1975b03aeb06c20c9d",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-44260ae607d3e1133195de2333e4fc8cede5975a3e5a3b7e4cc58e4a01c3f8e1"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-17ff62cd58d92de8dfbcaa78f701fa1cebe5e49447693f1975b03aeb06c20c9d",
+        "start": 0,
+        "end": 507
+      }
+    ]
+  }
+}
